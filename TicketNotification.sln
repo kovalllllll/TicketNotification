@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketNotification.API", "TicketNotification.API\TicketNotification.API.csproj", "{01BC0DD8-0BE4-4947-A464-9F7532677EA4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketNotification.Domain", "TicketNotification.Domain\TicketNotification.Domain.csproj", "{BF5ACA2B-B21D-4AE7-B5DF-A869FFE0DF20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketNotification.Infrastructure", "TicketNotification.Infrastructure\TicketNotification.Infrastructure.csproj", "{47D2FBD8-A2ED-4C39-A146-C1DCB98C73B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketNotification.Application", "TicketNotification.Application\TicketNotification.Application.csproj", "{F0C1C6AA-11F4-433B-88D8-A6238C3A7110}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SolutionItems", "SolutionItems", "{2CCEA18F-A110-411F-B5E3-B885C34D7647}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketNotification.Tests", "TicketNotification.Tests\TicketNotification.Tests.csproj", "{A5BE4825-E301-4485-A269-E91CB6BB37C4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{01BC0DD8-0BE4-4947-A464-9F7532677EA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01BC0DD8-0BE4-4947-A464-9F7532677EA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01BC0DD8-0BE4-4947-A464-9F7532677EA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01BC0DD8-0BE4-4947-A464-9F7532677EA4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF5ACA2B-B21D-4AE7-B5DF-A869FFE0DF20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF5ACA2B-B21D-4AE7-B5DF-A869FFE0DF20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF5ACA2B-B21D-4AE7-B5DF-A869FFE0DF20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF5ACA2B-B21D-4AE7-B5DF-A869FFE0DF20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47D2FBD8-A2ED-4C39-A146-C1DCB98C73B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47D2FBD8-A2ED-4C39-A146-C1DCB98C73B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47D2FBD8-A2ED-4C39-A146-C1DCB98C73B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47D2FBD8-A2ED-4C39-A146-C1DCB98C73B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0C1C6AA-11F4-433B-88D8-A6238C3A7110}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0C1C6AA-11F4-433B-88D8-A6238C3A7110}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0C1C6AA-11F4-433B-88D8-A6238C3A7110}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0C1C6AA-11F4-433B-88D8-A6238C3A7110}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5BE4825-E301-4485-A269-E91CB6BB37C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5BE4825-E301-4485-A269-E91CB6BB37C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5BE4825-E301-4485-A269-E91CB6BB37C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5BE4825-E301-4485-A269-E91CB6BB37C4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
